@@ -1,5 +1,5 @@
 {% set name = "geemap" %}
-{% set version = "0.39.0" %}
+{% set version = "0.39.1" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: be8c5998a7dd6ca7aa70e24a856a7441ee9c99e03f2d1dca5458743403515920
+  sha256: 10290a92d14f5cfd307869053312c6c6de338445fd7d420d9ed946ae33b6c5ec
 
 build:
   number: 0
